@@ -1,1 +1,4 @@
 pygame_env
+model
+__pycache__
+saved_models
